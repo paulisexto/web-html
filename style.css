@@ -1,0 +1,23 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: gold;
+}
+
+h2 {
+    color: red;
+}
+
+img {
+    border-radius: 15px;
+    margin: 20px;
+}
+
+ul {
+    list-style: none;
+}
