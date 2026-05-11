@@ -1,18 +1,26 @@
 body {
-    background-color: black;
+    
     color: white;
     font-family: Arial;
     text-align: center;
+    background-image: url(./fondo-de-ricardo.jpg);
+    background-size: cover;
 }
 
 h1 {
-    color: gold;
+    color: rgb(0, 213, 255);
 }
 
 h2 {
-    color: red;
+    color: rgb(0, 110, 255);
 }
 
+h3 {
+    color: rgb(0, 110, 255);
+}
+h5 {
+    color: rgb(0, 110, 255);
+}
 img {
     border-radius: 15px;
     margin: 20px;
@@ -20,4 +28,9 @@ img {
 
 ul {
     list-style: none;
+}
+
+img {
+    width: 30rem;
+    height: auto;
 }
